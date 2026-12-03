@@ -6,7 +6,7 @@
 
 
 <p align="center">
-    <a href="https://apps.apple.com/tw/app/ridetogether/id1624830120"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"></a>
+    <a href="https://apps.apple.com/tw/app/ridetogether/id1619743048"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"></a>
 </p>
 
 
@@ -80,18 +80,20 @@ An automobile tire stock management APP for a tire shop internal use.
 
 | Date  | Version | Update Information | 
 | ------------- |:-------------:| :-------------:|
-|  2025/04/04    | 2.0.1  | Layout fixed |
+|  2026/01/02    | 2.0.4  | Support iPhone duo & bug fixes |
+|  2026/01/02    | 2.0.3  | Support 12 inch search |
+|  2026/01/02    | 2.0.2  | Support iOS 26 appearance |
+|  2025/04/04    | 2.0.1  | Some tiny layout fixes |
 |  2025/03/17    | 2.0.0  | New Interface Release |
 |  2024/11/02    | 1.6.3  | [FIX] tap view area to hide keyboard & [FEATURE] add shake button animation |
 |  2024/09/30    | 1.6.2  | [FIX] open camera in main thread |
-|  2024/09/06    | 1.6.1  | Hot fixes ( [FIX] auto swipe up view when tap on textfield that covered by keyboard, [FIX] use scrollView to fit the layout on iphone SE )|
 
 ## Lastest Version 
-2.0.1
+2.0.4
 
 ## Requirement 
-- Xcode 14.0 or later
-- iOS 15.0 or later
+- Xcode 15.0 or later
+- iOS 18.6 or later
 - Swift 5
 
 ## Contact
